@@ -46,22 +46,59 @@ Metrics:
 - synptic weight state space
 
 ## KTH Layer 2/3 associative memory
-    - git@gitviz.kip.uni-heidelberg.de:hbp-sp9-benchmark-model-kthl23
+
+URL: git@gitviz.kip.uni-heidelberg.de:hbp-sp9-benchmark-model-kthl23
+
+Metrics:
+
+see Petrovici et al 2014 doi 10.1371/journal.pone.0108590
 
 ## Bielefeld associative memory
 
+TODO
+
 ## Potjans-Diesmann
-    - https://github.com/OpenSourceBrain/PotjansDiesmann2014
-    - https://github.com/NeuralEnsemble/PyNN/tree/master/examples/Potjans2014
+
+URLs:
+
+- https://github.com/OpenSourceBrain/PotjansDiesmann2014
+- https://github.com/NeuralEnsemble/PyNN/tree/master/examples/Potjans2014
+
+Metrics:
+
+- layer-specific distributions of ISI, CV, etc.
+- ...
+- build and run times
+- energy consumption
 
 ## Graz neural sampling
-    - git@gitviz.kip.uni-heidelberg.de:hbp-sp9-benchmark-model-neuralsampling.git
+
+URL: git@gitviz.kip.uni-heidelberg.de:hbp-sp9-benchmark-model-neuralsampling.git
+
+Metrics:
+
+TODO
 
 ## Brighton MNIST olfactory (Schmuker)
-    - git@gitviz.kip.uni-heidelberg.de:hbp-sp9-benchmark-model-multivariate.git
+
+URL: git@gitviz.kip.uni-heidelberg.de:hbp-sp9-benchmark-model-multivariate.git
+
+Metrics:
+
+Task 1: (classification on MNIST dataset) classification performance, time taken for build, learn, test phases
+Task 2: (variability of neuronal transfer functions) transfer function variability: mean, lower & upper quartiles
 
 ## Troyer et al. (1998) visual cortex model
-    - https://github.com/OpenSourceBrain/V1NetworkModels
+
+URL: https://github.com/OpenSourceBrain/V1NetworkModels
+
+Metrics: TODO
 
 ## Kremkow correlated inhibition/excitation
-    - git@gitviz.kip.uni-heidelberg.de:model-synfire-ffi.git
+
+URL: git@gitviz.kip.uni-heidelberg.de:model-synfire-ffi.git
+
+Metrics:
+
+see Petrovici et al 2014 doi 10.1371/journal.pone.0108590
+- stability of pulse propagation, depending on input
