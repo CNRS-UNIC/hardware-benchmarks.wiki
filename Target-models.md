@@ -1,0 +1,13 @@
+
+- simple f-I curve
+- Vogels-Abbott benchmark
+- Brunel network (2000)
+- Destexhe (2009)
+    - https://bitbucket.org/apdavison/destexhe_jcns_2009
+- KTH Layer 2/3 associative memory
+- Bielefeld associative memory
+- Potjans-Diesmann
+- Graz neural sampling
+- Brighton MNIST olfactory (Schmuker)
+- Troyer et al. (1998) visual cortex model
+- Kremkow correlated inhibition/excitation
