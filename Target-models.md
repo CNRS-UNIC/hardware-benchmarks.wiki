@@ -1,3 +1,9 @@
+For each model, we should fork or copy the code, and refactor or adapt it to fit in the benchmark framework - see https://electronicvisions.github.io/hbp-sp9-guidebook/benchmarks.html#benchmarks
+
+Step 1 is to obtain the benchmarks.json file
+Step 2 is to define the metrics, and modify the code to output the results.json file
+
+These steps can be done in either order.
 
 - simple f-I curve
     - this repository
@@ -21,4 +27,3 @@
     - https://github.com/OpenSourceBrain/V1NetworkModels
 - Kremkow correlated inhibition/excitation
     - git@gitviz.kip.uni-heidelberg.de:model-synfire-ffi.git
-
