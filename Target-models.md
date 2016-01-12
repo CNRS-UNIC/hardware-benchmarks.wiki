@@ -55,7 +55,11 @@ see Petrovici et al 2014 doi 10.1371/journal.pone.0108590
 
 ## Bielefeld associative memory
 
-TODO
+- https://github.com/hbp-sanncs/pynam
+
+Metrics:
+
+Information that can be recalled from trained network. Cf. Andreas Stöckel Master thesis Fig. 5.7
 
 ## Potjans-Diesmann
 
